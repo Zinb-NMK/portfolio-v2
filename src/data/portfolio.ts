@@ -546,6 +546,12 @@ ENDCLASS.`,
         external: true,
       },
       {
+        label: "Hashnode",
+        display: "hashnode.com/@manojtech",
+        href: "https://hashnode.com/@manojtech",
+        external: true,
+      },
+      {
         label: "Blog",
         display: "manoj-sapabap.blogspot.com",
         href: "https://manoj-sapabap.blogspot.com/",
