@@ -32,6 +32,7 @@ export interface ProjectItem {
   flowCaption: string;
   tags: string[];
   liveUrl?: string;
+  blogUrl?: string;
   screenshot: {
     src: string;
     alt: string;
@@ -224,6 +225,8 @@ ENDCLASS.`,
           flowCaption:
             "Backlog calculation, DB insert/update, and transaction navigation",
           tags: ["CDS Views", "Open SQL", "OO ALV Grid", "DB Insert / Update"],
+          blogUrl:
+            "https://manojtechhub.hashnode.dev/warehouse-material-backlog-report-in-sap-abap-a-real-world-project-implementation",
           screenshot: {
             src: "/images/warehouse-material-backlog.png",
             alt: "Warehouse Material Backlog Report showcase showing the selection screen, interactive ALV grid output, and backlog dispatch statuses",
