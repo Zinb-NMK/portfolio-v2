@@ -139,7 +139,7 @@ npm run start
 - **LinkedIn:** [linkedin.com/in/manojkumar-nagaram](https://linkedin.com/in/manojkumar-nagaram)
 - **GitHub:** [github.com/Zinb-NMK](https://github.com/Zinb-NMK)
 - **Hashnode:** [hashnode.com/@manojtech](https://hashnode.com/@manojtech)
-- **SAP ABAP Blog:** [manoj-sapabap.blogspot.com](https://manoj-sapabap.blogspot.com/)
+- **SAP ABAP Blog:** [manojtechhub.blogspot.com](https://manojtechhub.blogspot.com/)
 
 ---
 
