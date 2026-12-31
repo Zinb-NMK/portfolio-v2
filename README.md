@@ -1,5 +1,7 @@
 # {NMK} — Nagaram Manoj Kumar
 
+**Live Site:** [https://portfolio-v2-six-theta-54.vercel.app](https://portfolio-v2-six-theta-54.vercel.app)
+
 Personal portfolio website for **Nagaram Manoj Kumar**, an **SAP ABAP Developer** with hands-on project work across enterprise SAP ABAP reporting, data migration, enhancements, and deployed Python / AI applications.
 
 Built with **Next.js 15 (App Router)**, **TypeScript**, and **Tailwind CSS v4**, statically prerendered for fast, accessible loading on **Vercel**.
