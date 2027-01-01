@@ -2,7 +2,7 @@
 
 **Live Site:** [https://portfolio-v2-six-theta-54.vercel.app](https://portfolio-v2-six-theta-54.vercel.app)
 
-Personal portfolio website for **Nagaram Manoj Kumar**, an **SAP ABAP Developer** with hands-on project work across enterprise SAP ABAP reporting, data migration, enhancements, and deployed Python / AI applications.
+Personal portfolio website for **Nagaram Manoj Kumar**, an **SAP Certified - Joule Studio Developer** and **SAP ABAP Developer** with hands-on project work across enterprise SAP ABAP reporting, data migration, enhancements, and deployed Python / AI applications.
 
 Built with **Next.js 15 (App Router)**, **TypeScript**, and **Tailwind CSS v4**, statically prerendered for fast, accessible loading on **Vercel**.
 
@@ -17,6 +17,12 @@ Built with **Next.js 15 (App Router)**, **TypeScript**, and **Tailwind CSS v4**,
 - **Balanced Skills matrix** — Symmetrical 2×3 grid pairing **SAP ABAP** (mint `#8EF0C0`) with **Python, AI & Programming** (sky-cyan `#7DD3FC`), plus detailed technical notes inside each card.
 - **Statically prerendered & accessible** — All primary content is readable without JavaScript, with skip-to-content navigation, visible keyboard focus states, WCAG AA+ color contrast, dynamic `1200×630` static Open Graph preview, and `{NMK}` SVG favicon.
 - **Single-file content management** — All copy, links, timeline entries, skills, and projects live in [`src/data/portfolio.ts`](src/data/portfolio.ts).
+
+---
+
+## Certification
+
+- **[SAP Certified - Joule Studio Developer](https://www.credly.com/badges/6e0323d6-3794-447c-9805-ed4a3d18608d/public_url)** — Issued by **SAP** (verified on Credly). Validates fundamental and core knowledge of the Joule Studio Developer profile and the technical skills to contribute on a project team in a mentored role.
 
 ---
 
@@ -63,7 +69,7 @@ Built with **Next.js 15 (App Router)**, **TypeScript**, and **Tailwind CSS v4**,
 ```text
 portfolio-v2/
 ├── public/
-│   ├── images/                     # Project showcase screenshots (8 PNGs)
+│   ├── images/                     # Project screenshots (8 PNGs) + SAP Joule badge
 │   └── resume.pdf                  # Downloadable & viewable resume PDF
 ├── src/
 │   ├── app/

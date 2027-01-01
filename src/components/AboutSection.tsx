@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
 
 export function AboutSection() {
@@ -55,6 +56,49 @@ export function AboutSection() {
                 </div>
               ))}
             </dl>
+
+            <a
+              href={about.certification.verifyUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="skill-card-sky group mt-5 flex flex-col gap-4 p-4 sm:flex-row sm:items-center sm:p-5"
+            >
+              <div className="h-20 w-20 shrink-0 overflow-hidden rounded-xl border border-[#26262B] bg-white">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={about.certification.badgeImage}
+                  alt={about.certification.badgeAlt}
+                  width={340}
+                  height={340}
+                  loading="lazy"
+                  className="h-full w-full object-cover"
+                />
+              </div>
+
+              <div className="min-w-0 flex-1">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="font-mono text-[10px] font-medium tracking-[0.08em] text-[#7DD3FC] uppercase">
+                    Certification
+                  </span>
+                  <span className="inline-flex items-center gap-1 font-mono text-[11px] font-medium text-[#8EF0C0] transition-colors group-hover:text-[#F2F2EE]">
+                    Verify on Credly
+                    <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                  </span>
+                </div>
+
+                <h3 className="mt-1.5 font-display text-base font-semibold tracking-tight text-[#F2F2EE] sm:text-lg">
+                  {about.certification.title}
+                </h3>
+
+                <p className="mt-0.5 text-xs font-medium text-[#D7D9DC]">
+                  {about.certification.issuer}
+                </p>
+
+                <p className="mt-1.5 text-xs leading-relaxed text-[#9A9DA3]">
+                  {about.certification.summary}
+                </p>
+              </div>
+            </a>
           </div>
 
           {/* Right column: vertical career & education timeline */}

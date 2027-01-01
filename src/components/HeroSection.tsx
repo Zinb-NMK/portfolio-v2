@@ -23,9 +23,20 @@ export function HeroSection() {
             </span>
           </h1>
 
-          <p className="mt-4 text-base text-[#9A9DA3] sm:text-lg">
-            {hero.subtitle}
-          </p>
+          <div className="mt-4 flex flex-wrap items-center gap-3">
+            <p className="text-base text-[#9A9DA3] sm:text-lg">
+              {hero.subtitle}
+            </p>
+            <a
+              href={hero.certPill.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-full border border-[#8EF0C0]/30 bg-[#8EF0C0]/10 px-3 py-1 font-mono text-[11px] font-medium text-[#8EF0C0] transition-colors hover:border-[#8EF0C0]/60 hover:bg-[#8EF0C0]/15"
+            >
+              {hero.certPill.label}
+              <ArrowUpRight className="h-3 w-3 shrink-0" aria-hidden="true" />
+            </a>
+          </div>
 
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <a

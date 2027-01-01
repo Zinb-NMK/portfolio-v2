@@ -9,6 +9,7 @@ const PROFILE_LINES: {
 }[] = [
   { key: "name", padding: "     ", value: "'Nagaram Manoj Kumar'", terminator: "," },
   { key: "role", padding: "     ", value: "'SAP ABAP Developer'", terminator: "," },
+  { key: "cert", padding: "     ", value: "'SAP Joule Studio Dev'", terminator: "," },
   { key: "degree", padding: "   ", value: "'B.Tech CSE (AI) | 2022-2026'", terminator: "," },
   { key: "training", padding: " ", value: "'JKS Learning | SAP ABAP'", terminator: "," },
   { key: "sap_stack", padding: "", value: "'CDS · OO ALV · BDC · BAPI'", terminator: "," },
@@ -111,7 +112,7 @@ export function CodeCard() {
                 className="w-4 shrink-0 select-none text-right text-[#858991]"
                 aria-hidden="true"
               >
-                11
+                12
               </span>
               <span className="whitespace-pre">
                 <span className="text-[#8EF0C0]">ENDCLASS</span>

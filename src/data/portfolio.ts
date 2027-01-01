@@ -8,6 +8,17 @@ export interface AboutHighlight {
   label: string;
 }
 
+export interface CertificationItem {
+  id: string;
+  title: string;
+  shortTitle: string;
+  issuer: string;
+  badgeImage: string;
+  badgeAlt: string;
+  verifyUrl: string;
+  summary: string;
+}
+
 export interface TimelineEntry {
   id: string;
   kind: "Role" | "Experience" | "Education";
@@ -68,9 +79,9 @@ export interface ContactLink {
 export const portfolioData = {
   site: {
     brand: "{NMK}",
-    title: "Nagaram Manoj Kumar | SAP ABAP Developer",
+    title: "Nagaram Manoj Kumar | SAP ABAP & Joule Studio Developer",
     description:
-      "SAP ABAP Developer portfolio featuring layered CDS views, Object-Oriented ALV, BDC/BAPI, DDIC, enhancements, plus Python, AI/ML, and RAG projects.",
+      "SAP Certified - Joule Studio Developer and SAP ABAP Developer portfolio featuring layered CDS views, OO ALV, BDC/BAPI, DDIC, enhancements, and Python/AI projects.",
     resumeUrl: "/resume.pdf",
     resumeDownloadName: "Nagaram_Manoj_Kumar_Resume.pdf",
     footerYear: "2026",
@@ -90,18 +101,23 @@ export const portfolioData = {
     headlineBefore: "I build ABAP reports that turn SAP data into ",
     headlineAccent: "clear answers.",
     subtitle: "SAP ABAP Developer",
+    certPill: {
+      label: "SAP Certified · Joule Studio Developer",
+      href: "https://www.credly.com/badges/6e0323d6-3794-447c-9805-ed4a3d18608d/public_url",
+    },
     primaryCta: { label: "See my projects", href: "#projects" },
     secondaryCta: { label: "View resume", href: "/resume.pdf" },
     codeCard: {
       title: "ZCL_MANOJ_KUMAR",
       badge: "ABAP Class",
-      sourceMeta: "SAP ABAP + Python / AI",
+      sourceMeta: "SAP ABAP · Joule Studio · Python / AI",
       fieldsMeta: "8 projects",
       rawCode: `CLASS zcl_manoj_kumar DEFINITION FINAL.
   PUBLIC SECTION.
     CONSTANTS:
       name      TYPE string VALUE 'Nagaram Manoj Kumar',
       role      TYPE string VALUE 'SAP ABAP Developer',
+      cert      TYPE string VALUE 'SAP Joule Studio Dev',
       degree    TYPE string VALUE 'B.Tech CSE (AI) | 2022-2026',
       training  TYPE string VALUE 'JKS Learning | SAP ABAP',
       sap_stack TYPE string VALUE 'CDS · OO ALV · BDC · BAPI',
@@ -117,13 +133,25 @@ ENDCLASS.`,
     paragraphs: [
       "I am a B.Tech graduate in Computer Science & Engineering (AI) from Parul University, focused on building practical software that solves real-world business problems.",
       "Through hands-on SAP ABAP training at JKS Learning and end-to-end project work across sales and warehouse workflows, I learned to translate functional requirements into clean, dependable SAP solutions.",
-      "My foundation in Python, databases, and AI/ML lets me look at problems from both an application and enterprise perspective — ready to contribute from day one as an SAP ABAP Developer.",
+      "Now certified as an SAP Joule Studio Developer, I combine SAP ABAP fundamentals with Python and AI/ML experience — approaching problems from both an enterprise and intelligent-application perspective.",
     ],
     highlights: [
       { value: "08", label: "Projects (6 SAP · 2 Python/AI)" },
       { value: "7.5/10", label: "B.Tech CSE (AI) CGPA" },
       { value: "93.1%", label: "Intermediate (MPC)" },
     ] satisfies AboutHighlight[],
+    certification: {
+      id: "sap-joule-studio-developer",
+      title: "SAP Certified - Joule Studio Developer",
+      shortTitle: "Joule Studio Developer",
+      issuer: "SAP · Verified on Credly",
+      badgeImage: "/images/sap-joule-badge.png",
+      badgeAlt: "Official SAP Certified - Joule Studio Developer digital badge",
+      verifyUrl:
+        "https://www.credly.com/badges/6e0323d6-3794-447c-9805-ed4a3d18608d/public_url",
+      summary:
+        "Validates fundamental and core knowledge of the Joule Studio Developer profile and the technical skills to contribute on a project team in a mentored role.",
+    } satisfies CertificationItem,
     timelineHeading: "Journey & Education",
     timeline: [
       {
@@ -461,6 +489,7 @@ ENDCLASS.`,
               "BAPI",
               "OData",
               "SAP Enhancements",
+              "SAP Joule Studio",
               "SAP GUI",
               "Eclipse (ADT)",
             ],
@@ -519,7 +548,7 @@ ENDCLASS.`,
     availabilityLabel: "Open for opportunities",
     heading: "Open to SAP ABAP developer roles.",
     subtitle:
-      "Looking for an SAP ABAP developer who can also bridge Python and data workflows? View my resume or reach out directly.",
+      "SAP Certified Joule Studio Developer with hands-on SAP ABAP and Python/AI project work. View my resume or reach out directly.",
     primaryCta: { label: "View resume", href: "/resume.pdf" },
     secondaryCta: {
       label: "Download PDF",

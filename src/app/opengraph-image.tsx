@@ -104,7 +104,7 @@ export default function OpenGraphImage() {
             color: "#9A9DA3",
           }}
         >
-          <span>SAP ABAP · CDS Views · OO ALV · Python · AI / ML</span>
+          <span>SAP ABAP · Joule Studio Certified · Python · AI / ML</span>
           <span style={{ color: "#8EF0C0" }}>Open to roles</span>
         </div>
       </div>
