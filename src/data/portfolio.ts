@@ -223,6 +223,8 @@ ENDCLASS.`,
           flowSteps: ["base", "aggregation", "composite", "consumption"],
           flowCaption: "Layered CDS views feeding CL_SALV_TABLE OO ALV output",
           tags: ["Layered CDS", "CL_SALV_TABLE", "OO ALV", "Selection Screen"],
+          blogUrl:
+            "https://manojtechhub.blogspot.com/2027/01/end-to-end-sales-order-lifecycle-report.html",
           screenshot: {
             src: "/images/sales-order-lifecycle.png",
             alt: "Sales Order Lifecycle Report showcase showing the selection screen, consolidated delivery and billing ALV output, and technical highlights",
