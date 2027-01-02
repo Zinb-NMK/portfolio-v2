@@ -172,57 +172,58 @@ export function ProjectsShowcase({ items }: ProjectsShowcaseProps) {
                 <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#9A9DA3]">
                   {project.summary}
                 </p>
-
-                <div className="mt-auto flex w-full items-center justify-between pt-3 font-mono text-[10px] text-[#9A9DA3]">
-                  <span
-                    className={
-                      isPinned
-                        ? isMint
-                          ? "text-[#8EF0C0]"
-                          : "text-[#7DD3FC]"
-                        : undefined
-                    }
-                  >
-                    {isPinned
-                      ? "Selected"
-                      : isSelected
-                        ? "Previewing"
-                        : "View details"}
-                  </span>
-                </div>
               </button>
 
-              {project.blogUrl || project.liveUrl ? (
-                <div className="absolute right-4 bottom-3.5 flex items-center gap-1.5">
-                  {project.blogUrl ? (
-                    <a
-                      href={project.blogUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 font-mono text-[10px] font-medium transition-colors ${
-                        isMint
-                          ? "border-[#8EF0C0]/35 bg-[#8EF0C0]/10 text-[#8EF0C0] hover:border-[#8EF0C0]/65 hover:bg-[#8EF0C0]/20"
-                          : "border-[#7DD3FC]/35 bg-[#7DD3FC]/10 text-[#7DD3FC] hover:border-[#7DD3FC]/65 hover:bg-[#7DD3FC]/20"
-                      }`}
-                    >
-                      Blog
-                      <ArrowUpRight className="h-2.5 w-2.5" aria-hidden="true" />
-                    </a>
-                  ) : null}
+              <div className="mt-auto flex flex-wrap items-center justify-between gap-2 pt-3 font-mono text-[10px] text-[#9A9DA3]">
+                <span
+                  className={
+                    isPinned
+                      ? isMint
+                        ? "text-[#8EF0C0]"
+                        : "text-[#7DD3FC]"
+                      : undefined
+                  }
+                >
+                  {isPinned
+                    ? "Selected"
+                    : isSelected
+                      ? "Previewing"
+                      : "View details"}
+                </span>
 
-                  {project.liveUrl ? (
-                    <a
-                      href={project.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 rounded-full border border-[#7DD3FC]/35 bg-[#7DD3FC]/10 px-2 py-0.5 font-mono text-[10px] font-medium text-[#7DD3FC] transition-colors hover:border-[#7DD3FC]/65 hover:bg-[#7DD3FC]/20"
-                    >
-                      Live
-                      <ArrowUpRight className="h-2.5 w-2.5" aria-hidden="true" />
-                    </a>
-                  ) : null}
-                </div>
-              ) : null}
+                {project.blogLinks?.length || project.liveUrl ? (
+                  <div className="flex flex-wrap items-center justify-end gap-1.5">
+                    {project.blogLinks?.map((blog) => (
+                      <a
+                        key={blog.url}
+                        href={blog.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={`inline-flex items-center gap-0.5 rounded-full border px-2 py-0.5 font-mono text-[10px] font-medium transition-colors ${
+                          isMint
+                            ? "border-[#8EF0C0]/35 bg-[#8EF0C0]/10 text-[#8EF0C0] hover:border-[#8EF0C0]/65 hover:bg-[#8EF0C0]/20"
+                            : "border-[#7DD3FC]/35 bg-[#7DD3FC]/10 text-[#7DD3FC] hover:border-[#7DD3FC]/65 hover:bg-[#7DD3FC]/20"
+                        }`}
+                      >
+                        {blog.label}
+                        <ArrowUpRight className="h-2.5 w-2.5" aria-hidden="true" />
+                      </a>
+                    ))}
+
+                    {project.liveUrl ? (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-0.5 rounded-full border border-[#7DD3FC]/35 bg-[#7DD3FC]/10 px-2 py-0.5 font-mono text-[10px] font-medium text-[#7DD3FC] transition-colors hover:border-[#7DD3FC]/65 hover:bg-[#7DD3FC]/20"
+                      >
+                        Live
+                        <ArrowUpRight className="h-2.5 w-2.5" aria-hidden="true" />
+                      </a>
+                    ) : null}
+                  </div>
+                ) : null}
+              </div>
             </div>
           );
         })}
@@ -297,9 +298,10 @@ export function ProjectsShowcase({ items }: ProjectsShowcaseProps) {
                 </span>
               ) : null}
 
-              {activeProject.blogUrl ? (
+              {activeProject.blogLinks?.map((blog) => (
                 <a
-                  href={activeProject.blogUrl}
+                  key={blog.url}
+                  href={blog.url}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`inline-flex items-center gap-1 rounded-full border px-3 py-1 font-mono text-[11px] font-medium transition-colors ${
@@ -308,10 +310,10 @@ export function ProjectsShowcase({ items }: ProjectsShowcaseProps) {
                       : "border-[#7DD3FC]/40 bg-[#7DD3FC]/12 text-[#7DD3FC] hover:border-[#7DD3FC]/70 hover:bg-[#7DD3FC]/20"
                   }`}
                 >
-                  Read Blog
+                  {blog.label === "Blog" ? "Read Blog" : blog.label}
                   <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
                 </a>
-              ) : null}
+              ))}
 
               {activeProject.liveUrl ? (
                 <a
@@ -436,9 +438,10 @@ export function ProjectsShowcase({ items }: ProjectsShowcaseProps) {
                 </div>
 
                 <div className="flex shrink-0 items-center gap-2">
-                  {activeProject.blogUrl ? (
+                  {activeProject.blogLinks?.map((blog) => (
                     <a
-                      href={activeProject.blogUrl}
+                      key={blog.url}
+                      href={blog.url}
                       target="_blank"
                       rel="noopener noreferrer"
                       className={`hidden items-center gap-1 rounded-xl border px-3 py-2 text-xs font-medium transition-colors sm:inline-flex ${
@@ -447,10 +450,10 @@ export function ProjectsShowcase({ items }: ProjectsShowcaseProps) {
                           : "border-[#7DD3FC]/40 bg-[#7DD3FC]/12 text-[#7DD3FC] hover:bg-[#7DD3FC]/20"
                       }`}
                     >
-                      Read Blog
+                      {blog.label === "Blog" ? "Read Blog" : blog.label}
                       <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </a>
-                  ) : null}
+                  ))}
                   {activeProject.liveUrl ? (
                     <a
                       href={activeProject.liveUrl}

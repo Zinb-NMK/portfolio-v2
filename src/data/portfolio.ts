@@ -31,6 +31,11 @@ export interface TimelineEntry {
   current?: boolean;
 }
 
+export interface ProjectBlogLink {
+  label: string;
+  url: string;
+}
+
 export interface ProjectItem {
   id: string;
   index: string;
@@ -43,7 +48,7 @@ export interface ProjectItem {
   flowCaption: string;
   tags: string[];
   liveUrl?: string;
-  blogUrl?: string;
+  blogLinks?: ProjectBlogLink[];
   screenshot: {
     src: string;
     alt: string;
@@ -223,8 +228,12 @@ ENDCLASS.`,
           flowSteps: ["base", "aggregation", "composite", "consumption"],
           flowCaption: "Layered CDS views feeding CL_SALV_TABLE OO ALV output",
           tags: ["Layered CDS", "CL_SALV_TABLE", "OO ALV", "Selection Screen"],
-          blogUrl:
-            "https://manojtechhub.blogspot.com/2027/01/end-to-end-sales-order-lifecycle-report.html",
+          blogLinks: [
+            {
+              label: "Blog",
+              url: "https://manojtechhub.blogspot.com/2027/01/end-to-end-sales-order-lifecycle-report.html",
+            },
+          ],
           screenshot: {
             src: "/images/sales-order-lifecycle.png",
             alt: "Sales Order Lifecycle Report showcase showing the selection screen, consolidated delivery and billing ALV output, and technical highlights",
@@ -255,8 +264,16 @@ ENDCLASS.`,
           flowCaption:
             "Backlog calculation, DB insert/update, and transaction navigation",
           tags: ["CDS Views", "Open SQL", "OO ALV Grid", "DB Insert / Update"],
-          blogUrl:
-            "https://manojtechhub.hashnode.dev/warehouse-material-backlog-report-in-sap-abap-a-real-world-project-implementation",
+          blogLinks: [
+            {
+              label: "Hashnode",
+              url: "https://manojtechhub.hashnode.dev/warehouse-material-backlog-report-in-sap-abap-a-real-world-project-implementation",
+            },
+            {
+              label: "Blog",
+              url: "https://manojtechhub.blogspot.com/2026/12/material-warehouse-backlog-report.html",
+            },
+          ],
           screenshot: {
             src: "/images/warehouse-material-backlog.png",
             alt: "Warehouse Material Backlog Report showcase showing the selection screen, interactive ALV grid output, and backlog dispatch statuses",

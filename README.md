@@ -31,7 +31,7 @@ Built with **Next.js 15 (App Router)**, **TypeScript**, and **Tailwind CSS v4**,
 | # | Project | Track | Highlights |
 | --- | --- | --- | --- |
 | 01 | **Sales Order Lifecycle Report** | SAP ABAP | Layered CDS views (`base → aggregation → composite → consumption`) & `CL_SALV_TABLE` OO ALV — [Implementation Blog](https://manojtechhub.blogspot.com/2027/01/end-to-end-sales-order-lifecycle-report.html) |
-| 02 | **Warehouse Material Backlog Report** | SAP ABAP | CDS + Open SQL, interactive editable OO ALV Grid, DB insert/update, double-click nav (`MM03`, `VA03`, `VL03N`, `XD03`) — [Implementation Blog](https://manojtechhub.hashnode.dev/warehouse-material-backlog-report-in-sap-abap-a-real-world-project-implementation) |
+| 02 | **Warehouse Material Backlog Report** | SAP ABAP | CDS + Open SQL, interactive editable OO ALV Grid, DB insert/update, double-click nav (`MM03`, `VA03`, `VL03N`, `XD03`) — [Hashnode](https://manojtechhub.hashnode.dev/warehouse-material-backlog-report-in-sap-abap-a-real-world-project-implementation) · [Blog](https://manojtechhub.blogspot.com/2026/12/material-warehouse-backlog-report.html) |
 | 03 | **Material Master Upload** | SAP ABAP | BDC (`MM01` Session & Call Transaction) and `BAPI_MATERIAL_SAVEDATA` |
 | 04 | **SAP Enhancement Framework** | SAP ABAP | User Exits, Customer Exits, BAdIs, and Implicit / Explicit Enhancements |
 | 05 | **DDIC Object Management** | SAP ABAP | Domains, Data Elements, Structures, Tables, Views, Search Helps, Lock Objects, and TMG |
